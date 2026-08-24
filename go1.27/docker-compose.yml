@@ -1,0 +1,9 @@
+name: go-env-127
+
+services:
+  app:
+    image: golang:1.27
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: tail -f /dev/null

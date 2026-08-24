@@ -1,0 +1,9 @@
+name: go-env-126
+
+services:
+  app:
+    image: golang:1.26
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: tail -f /dev/null
